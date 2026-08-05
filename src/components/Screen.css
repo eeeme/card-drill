@@ -1,0 +1,28 @@
+.screen-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.screen-back {
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--felt-line);
+  background: var(--surface-2);
+  color: var(--text);
+  font-size: 1.2rem;
+  line-height: 1;
+}
+.screen-back:active {
+  transform: scale(0.94);
+}
+.screen-back-spacer {
+  width: 40px;
+  height: 40px;
+  flex: none;
+}
+.screen-head .screen-title {
+  margin-top: 6px;
+}

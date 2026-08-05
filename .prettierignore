@@ -1,0 +1,6 @@
+dist
+dev-dist
+coverage
+package-lock.json
+# 仕様ドキュメントは原文を尊重して整形対象外
+*.md

@@ -1,0 +1,149 @@
+.stage {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.stage-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46vh;
+  padding: 12px;
+}
+
+.stage-counter {
+  text-align: center;
+  color: var(--text-dim);
+  font-size: 0.85rem;
+}
+.stage-counter .mono {
+  color: var(--gold-soft);
+  font-size: 1.1rem;
+}
+
+.stage-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.result-head {
+  text-align: center;
+  padding: 8px 0 4px;
+}
+.result-accuracy {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 3.4rem;
+  font-weight: 700;
+  line-height: 1;
+}
+.result-accuracy--good {
+  color: var(--ok);
+}
+.result-accuracy--mid {
+  color: var(--gold-soft);
+}
+.result-accuracy--bad {
+  color: var(--ng);
+}
+.result-detail {
+  color: var(--text-dim);
+  font-size: 0.85rem;
+  margin-top: 8px;
+}
+
+.legend {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  font-size: 0.72rem;
+  color: var(--text-dim);
+}
+.legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.legend i {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  display: inline-block;
+}
+.legend .sw-lit {
+  background: var(--lit);
+}
+.legend .sw-grayed {
+  background: var(--grayed);
+}
+.legend .sw-ok {
+  background: var(--ok);
+}
+.legend .sw-ng {
+  background: var(--ng);
+}
+
+.quiz-question {
+  text-align: center;
+  font-size: 1.3rem;
+  font-weight: 600;
+  padding: 8px 0;
+}
+.quiz-timer {
+  text-align: center;
+  font-family: var(--mono);
+  font-size: 1.6rem;
+  color: var(--gold-soft);
+}
+.quiz-timer--danger {
+  color: var(--ng);
+}
+
+.answer-input {
+  width: 100%;
+  min-height: var(--tap);
+  text-align: center;
+  font-family: var(--mono);
+  font-size: 2rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--felt-line);
+  background: var(--surface-2);
+  color: var(--text);
+}
+
+.prob-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.prob-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.prob-row__label {
+  flex: none;
+  width: 92px;
+  font-size: 0.85rem;
+  color: var(--text-dim);
+}
+.prob-row__bar {
+  flex: 1;
+  height: 12px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  overflow: hidden;
+}
+.prob-row__fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--gold), var(--gold-soft));
+  transition: width 0.3s ease;
+}
+.prob-row__val {
+  flex: none;
+  width: 84px;
+  text-align: right;
+  font-family: var(--mono);
+  color: var(--gold-soft);
+}

@@ -1,0 +1,109 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.field__label {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: var(--text);
+}
+.field__hint {
+  color: var(--text-faint);
+  font-size: 0.72rem;
+}
+
+/* トグルスイッチ */
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: none;
+  border: 0;
+  padding: 6px 0;
+  min-height: var(--tap);
+}
+.toggle__track {
+  position: relative;
+  width: 46px;
+  height: 26px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  border: 1px solid var(--felt-line);
+  transition: background 0.18s ease;
+  flex: none;
+}
+.toggle--on .toggle__track {
+  background: var(--gold);
+  border-color: var(--gold);
+}
+.toggle__knob {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #fff;
+  transition: transform 0.18s ease;
+}
+.toggle--on .toggle__knob {
+  transform: translateX(20px);
+}
+.toggle__label {
+  font-size: 0.9rem;
+  color: var(--text-dim);
+}
+
+/* スライダー */
+.slider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.slider__input {
+  flex: 1;
+  accent-color: var(--gold);
+  height: 28px;
+}
+.slider__value {
+  min-width: 62px;
+  text-align: right;
+  color: var(--gold-soft);
+  font-size: 0.9rem;
+}
+
+/* チップ（マーク選択など） */
+.chip {
+  min-width: var(--tap);
+  min-height: var(--tap);
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--felt-line);
+  background: var(--surface-2);
+  color: var(--text-dim);
+  font-size: 1rem;
+  transition:
+    background 0.15s ease,
+    color 0.15s ease,
+    transform 0.08s ease;
+}
+.chip:active {
+  transform: scale(0.95);
+}
+.chip--on {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: #201a06;
+  font-weight: 700;
+}
+.chip--red.chip--on {
+  background: var(--card-red);
+  border-color: var(--card-red);
+  color: #fff;
+}
+.chip--red {
+  color: var(--card-red);
+}

@@ -1,0 +1,94 @@
+.card-face {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface-raised);
+  border-radius: 14px;
+  box-shadow: var(--shadow-card);
+  aspect-ratio: 3 / 4.2;
+  user-select: none;
+  overflow: hidden;
+}
+.card-face--lg {
+  width: min(58vw, 230px);
+}
+.card-face--md {
+  width: 96px;
+}
+.card-face--sm {
+  width: 60px;
+  border-radius: 8px;
+}
+
+.card-face--red {
+  color: var(--card-red);
+}
+.card-face--black {
+  color: var(--card-black);
+}
+
+.card-face__pip {
+  font-size: 3.4rem;
+  line-height: 1;
+}
+.card-face--md .card-face__pip {
+  font-size: 1.8rem;
+}
+.card-face--sm .card-face__pip {
+  font-size: 1.1rem;
+}
+
+.card-face__corner {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1;
+  font-weight: 700;
+}
+.card-face__corner--tl {
+  top: 8px;
+  left: 10px;
+}
+.card-face__corner--br {
+  bottom: 8px;
+  right: 10px;
+  transform: rotate(180deg);
+}
+.card-face__rank {
+  font-size: 1.25rem;
+}
+.card-face__suit {
+  font-size: 1rem;
+  margin-top: 2px;
+}
+.card-face--md .card-face__rank {
+  font-size: 0.8rem;
+}
+.card-face--md .card-face__suit {
+  font-size: 0.7rem;
+}
+.card-face--sm .card-face__corner {
+  display: none;
+}
+
+/* スライドイン演出：画面外（右）から中央へ。transform + transition のみ。 */
+.card-face--slide {
+  animation: card-slide-in 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+}
+@keyframes card-slide-in {
+  from {
+    transform: translateX(120%) rotate(6deg);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0) rotate(0);
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card-face--slide {
+    animation: none;
+  }
+}

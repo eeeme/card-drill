@@ -1,0 +1,49 @@
+/* 配色トークン：ダークモード前提／深緑テーブル／赤黒カード／ゴールド差し色 */
+:root {
+  /* テーブル（カジノフェルト風の深緑グラデ） */
+  --felt-bg: #0b241b;
+  --felt-bg-2: #0f3d2e;
+  --felt-line: #164a38;
+
+  /* サーフェス（カード面・パネル） */
+  --surface: #14352a;
+  --surface-2: #1b4133;
+  --surface-raised: #ffffff; /* カードの白地 */
+  --overlay: rgba(4, 16, 12, 0.72);
+
+  /* カードのマーク色 */
+  --card-red: #c8102e;
+  --card-black: #14151a;
+
+  /* 差し色ゴールド */
+  --gold: #c9a227;
+  --gold-soft: #e2c25a;
+
+  /* テキスト */
+  --text: #eaf3ee;
+  --text-dim: #9db5a8;
+  --text-faint: #5f7a6d;
+
+  /* 状態 */
+  --lit: #f4e9c9; /* 点灯（未出） */
+  --lit-glow: rgba(226, 194, 90, 0.35);
+  --grayed: #33463d; /* グレーアウト（出た） */
+  --grayed-text: #55695d;
+  --ok: #46b877;
+  --ng: #e0554b;
+
+  /* 形状・間隔 */
+  --radius: 12px;
+  --radius-sm: 8px;
+  --radius-lg: 20px;
+  --gap: 12px;
+  --pad: 16px;
+
+  /* 等幅（数字を静かに揃える） */
+  --mono: 'SFMono-Regular', ui-monospace, 'Roboto Mono', 'DejaVu Sans Mono', monospace;
+
+  --shadow-card: 0 6px 18px rgba(0, 0, 0, 0.4);
+  --shadow-soft: 0 2px 8px rgba(0, 0, 0, 0.3);
+
+  --tap: 44px; /* 最小タップ領域 */
+}
