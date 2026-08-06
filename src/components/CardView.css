@@ -28,15 +28,65 @@
   color: var(--card-black);
 }
 
+/* ピップ（マーク）を配置する内側フィールド。四隅のインデックスと干渉しないよう内側に寄せる。 */
+.card-face__pips {
+  position: absolute;
+  inset: 12% 20%;
+}
 .card-face__pip {
-  font-size: 3.4rem;
+  position: absolute;
+  transform: translate(-50%, -50%);
   line-height: 1;
+  font-size: 1.5rem;
+}
+.card-face__pip.is-flip {
+  transform: translate(-50%, -50%) rotate(180deg);
+}
+.card-face__pip.is-ace {
+  font-size: 2.8rem;
 }
 .card-face--md .card-face__pip {
-  font-size: 1.8rem;
+  font-size: 0.72rem;
+}
+.card-face--md .card-face__pip.is-ace {
+  font-size: 1.4rem;
 }
 .card-face--sm .card-face__pip {
-  font-size: 1.1rem;
+  font-size: 0.5rem;
+}
+.card-face--sm .card-face__pip.is-ace {
+  font-size: 0.9rem;
+}
+
+/* J/Q/K の絵札表示（大きな文字＋マーク）。 */
+.card-face__court {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+.card-face__court-letter {
+  font-size: 3rem;
+  font-weight: 700;
+}
+.card-face__court-suit {
+  font-size: 1.2rem;
+  margin-top: 4px;
+}
+.card-face--md .card-face__court-letter {
+  font-size: 1.6rem;
+}
+.card-face--md .card-face__court-suit {
+  font-size: 0.7rem;
+  margin-top: 2px;
+}
+.card-face--sm .card-face__court-letter {
+  font-size: 1rem;
+}
+.card-face--sm .card-face__court-suit {
+  font-size: 0.5rem;
+  margin-top: 1px;
 }
 
 .card-face__corner {
